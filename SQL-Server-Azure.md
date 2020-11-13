@@ -5,3 +5,8 @@
 0 - [Azure na Prática Gratuito #7 - Administrando Bancos de Dados no Azure](https://www.youtube.com/watch?v=0GlihqlIzzY) <br>
 1 - [Azure SQL Database | Módulo 01: Conceitos básicos para iniciar essa jornada na Nuvem](https://cursos.powertuning.com.br/course?courseid=mdulo-01-azure-sql-database-conceitos-bsicos-para-iniciar-essa-jornada-na-nuvem) <br>
 2 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) <br>
+
+
+**Outros**
+
+[Como executar SQL Server no Azure](https://www.youtube.com/watch?v=sCXaLnau2LY) <br>
