@@ -11,3 +11,4 @@
 **Outros**
 
 [Como executar SQL Server no Azure](https://www.youtube.com/watch?v=sCXaLnau2LY) <br>
+[Como executar SQL Server no Azure](https://www.youtube.com/watch?v=sCXaLnau2LY&t=174s) <br>
