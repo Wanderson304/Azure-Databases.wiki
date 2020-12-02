@@ -11,3 +11,4 @@
 **Outros**
 
 [Como executar SQL Server no Azure](https://www.youtube.com/watch?v=sCXaLnau2LY) <br>
+[Azure para DBAs On-Premises](https://www.youtube.com/watch?v=8FwddiAcr30) <br>
