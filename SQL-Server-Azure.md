@@ -17,6 +17,8 @@
 
 **Backup**
 
+[Backups automatizados – banco de dados SQL do Azure & SQL Instância Gerenciada](https://docs.microsoft.com/pt-br/azure/azure-sql/database/automated-backups-overview?tabs=single-database) <br>
+
 [Backup e restauração do SQL Server com o Serviço de Armazenamento de Blobs do Microsoft Azure](https://docs.microsoft.com/pt-br/sql/relational-databases/backup-restore/sql-server-backup-and-restore-with-microsoft-azure-blob-storage-service?view=sql-server-ver15) <br>
 [SQL Server backups to Azure Blob storage](https://dallasdbas.com/sql-backups-azure-storage/) <br>
 [Início Rápido: Backup e restauração do SQL no serviço de armazenamento de Blob do Azure](https://docs.microsoft.com/pt-br/sql/relational-databases/tutorial-sql-server-backup-and-restore-to-azure-blob-storage-service?view=sql-server-ver15&tabs=SSMS) <br>
