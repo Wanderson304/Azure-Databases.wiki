@@ -14,3 +14,8 @@
 [Azure para DBAs On-Premises](https://www.youtube.com/watch?v=8FwddiAcr30) <br>
 [Azure na Prática Gratuito #7 - Administrando Bancos de Dados no Azure](https://www.youtube.com/watch?v=0GlihqlIzzY) <br>
 [Azure para iniciantes - Oficial Microsoft](https://www.youtube.com/watch?v=JpMjJzJaLAg&list=PLlrxD0HtieHi5c9-i_Dnxw9vxBY-TqaeN&index=2) <br>
+
+**Backup**
+
+[SQL Server backups to Azure Blob storage](https://dallasdbas.com/sql-backups-azure-storage/) <br>
+[Início Rápido: Backup e restauração do SQL no serviço de armazenamento de Blob do Azure](https://docs.microsoft.com/pt-br/sql/relational-databases/tutorial-sql-server-backup-and-restore-to-azure-blob-storage-service?view=sql-server-ver15&tabs=SSMS) <br>
