@@ -11,7 +11,7 @@
 
 **Outros**
 
-[Como executar SQL Server no Azure](https://www.youtube.com/watch?v=sCXaLnau2LY) - ... <br>
+[Como executar SQL Server no Azure](https://www.youtube.com/watch?v=sCXaLnau2LY) - 39:00 ... <br>
 [Azure para DBAs On-Premises](https://www.youtube.com/watch?v=8FwddiAcr30) <br>
 [Azure na Prática Gratuito #7 - Administrando Bancos de Dados no Azure](https://www.youtube.com/watch?v=0GlihqlIzzY) <br>
 [Azure para iniciantes - Oficial Microsoft](https://www.youtube.com/watch?v=JpMjJzJaLAg&list=PLlrxD0HtieHi5c9-i_Dnxw9vxBY-TqaeN&index=2) <br>
