@@ -40,5 +40,8 @@
 4 - [Azure DP-900 Exam Questions 2021 LATEST | Microsoft Azure Data Fundamentals Certification| 100% PASS](https://www.youtube.com/watch?v=k6pZH5E7R1M) <br>
 5 - [DP-900 Exam Questions - Microsoft Azure Data Fundamentals](https://www.youtube.com/watch?v=zvH9eZucRJo&list=PLxSTFs_nMaOSIfMOEXZPLQlJAXGf2ftBW) <br>
 
+**Microsoft Azure Database Administrator Associate**
 
+[Exame DP-300: Administering Relational Databases on Microsoft Azure](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-300) <br>
 
+?????
