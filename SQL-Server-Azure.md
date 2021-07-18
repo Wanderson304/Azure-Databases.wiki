@@ -25,3 +25,18 @@
 [Início Rápido: Backup e restauração do SQL no serviço de armazenamento de Blob do Azure](https://docs.microsoft.com/pt-br/sql/relational-databases/tutorial-sql-server-backup-and-restore-to-azure-blob-storage-service?view=sql-server-ver15&tabs=SSMS) <br>
 [How to use Azure Blog Storage for SQL Server Backup and Restore](https://www.mssqltips.com/sqlservertip/5941/how-to-use-azure-blog-storage-for-sql-server-backup-and-restore/) <br>
 [Azure Backup: SQL Databases and How To Back Them Up](https://cloud.netapp.com/blog/hosted-database-backup-azure) <br>
+
+**Certificação**
+
+**Microsoft Azure Data Fundamentals**
+
+1 - [Live DP-900](https://www.youtube.com/watch?v=vdovHsyvnfA) <br>
+1 - [DP-900 Microsoft Azure Virtual Training Day: Data Fundamentals Part 1](https://www.youtube.com/watch?v=xMPeXsze9kM) <br>
+2 - [DP-900 Microsoft Azure Virtual Training Day: Data Fundamentals Part 2](https://www.youtube.com/watch?v=clA55ut3n6w) <br>
+
+3 - [Microsoft Azure Data Fundamentals Certification Workshop (DP-900) | How to Easily Pass DP-900 Exam](https://www.youtube.com/watch?v=lJbVZ96Fo1M&list=PLdleRs-hqhGZYcFGHQWRu3sG_Y-PsPOfe) <br
+4 - [Azure DP-900 Exam Questions 2021 LATEST | Microsoft Azure Data Fundamentals Certification| 100% PASS](https://www.youtube.com/watch?v=k6pZH5E7R1M) <br>
+5 - [DP-900 Exam Questions - Microsoft Azure Data Fundamentals](https://www.youtube.com/watch?v=zvH9eZucRJo&list=PLxSTFs_nMaOSIfMOEXZPLQlJAXGf2ftBW) <br>
+
+
+
