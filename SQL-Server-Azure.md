@@ -15,7 +15,7 @@
 [Azure para DBAs On-Premises](https://www.youtube.com/watch?v=8FwddiAcr30) - OK <br>
 [Azure na Prática Gratuito #7 - Administrando Bancos de Dados no Azure](https://www.youtube.com/watch?v=0GlihqlIzzY) - 1:00:00 ... <br>
 [Automatizando a criação de bancos de dados no Azure](https://www.youtube.com/watch?v=zK6PoMX2tLM) <br>
-[Azure para iniciantes - Oficial Microsoft](https://www.youtube.com/watch?v=JpMjJzJaLAg&list=PLlrxD0HtieHi5c9-i_Dnxw9vxBY-TqaeN&index=2) <br>
+[Azure SQL para iniciantes - Oficial Microsoft](https://www.youtube.com/watch?v=JpMjJzJaLAg&list=PLlrxD0HtieHi5c9-i_Dnxw9vxBY-TqaeN&index=2) <br>
 
 **Backup**
 
