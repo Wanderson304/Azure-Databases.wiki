@@ -2,7 +2,7 @@
 
 [Documentação do SQL Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/) <br>
 
-1 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) <br>
+1 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) - ... <br>
 2 - [Azure SQL Database | Módulo 01: Conceitos básicos para iniciar essa jornada na Nuvem](https://cursos.powertuning.com.br/course?courseid=mdulo-01-azure-sql-database-conceitos-bsicos-para-iniciar-essa-jornada-na-nuvem) <br>
 3 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) <br>
 4 - [Azure SQL Database | DBA Pleno Azure MySQL MariaDB PostgreSQL SQL Server + T-SQL](https://www.udemy.com/course/dba-no-azure-mysql-mariadb-postgresql-sql-server/) <br>
