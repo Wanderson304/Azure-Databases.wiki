@@ -1,4 +1,4 @@
-**SQL Server Azure**
+**SQL Azure**
 
 [Documentação do SQL Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/) <br>
 
