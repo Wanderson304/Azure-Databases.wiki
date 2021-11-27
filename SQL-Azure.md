@@ -47,3 +47,8 @@ Realizar a prova de Azure Database Fundamentos
 [Exame DP-300: Administering Relational Databases on Microsoft Azure](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-300) <br>
 
 ?????
+
+
+**Comandos**
+
+[Criar usuário e conceder permissão](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/5-exercise-configure-authentication) <br>
