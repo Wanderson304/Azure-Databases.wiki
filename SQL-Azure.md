@@ -52,3 +52,4 @@ Realizar a prova de Azure Database Fundamentos
 **Comandos**
 
 [Criar usuário e conceder permissão](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/5-exercise-configure-authentication) <br>
+[Permitir que usuários vejam dados mascarados](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/9-exercise-data-classification-masking-audit) <br>
