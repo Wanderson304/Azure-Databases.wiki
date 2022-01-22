@@ -19,6 +19,7 @@ Realizar a prova de Azure Database Fundamentos
 [Azure na Prática Gratuito #7 - Administrando Bancos de Dados no Azure](https://www.youtube.com/watch?v=0GlihqlIzzY) - OK<br>
 [Automatizando a criação de bancos de dados no Azure](https://www.youtube.com/watch?v=zK6PoMX2tLM) - ...<br>
 [Azure SQL para iniciantes - Oficial Microsoft](https://www.youtube.com/watch?v=JpMjJzJaLAg&list=PLlrxD0HtieHi5c9-i_Dnxw9vxBY-TqaeN&index=2) <br>
+[Course DP-900T00: Microsoft Azure Data Fundamental](https://docs.microsoft.com/pt-br/users/msftofficialcurriculum-4292/collections/neqjf74rqyw86j?wt.mc_id=esi_m2l_content_wwl) <br>
 
 **Backup**
 
