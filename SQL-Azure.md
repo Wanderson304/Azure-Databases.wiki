@@ -36,7 +36,7 @@ Realizar a prova de Azure Database Fundamentos
 
 [Exame DP-900: Microsoft Azure Data Fundamentals](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-900) <br>
 
-0 - [Course DP-900T00: Microsoft Azure Data Fundamental](https://docs.microsoft.com/pt-br/users/msftofficialcurriculum-4292/collections/neqjf74rqyw86j?wt.mc_id=esi_m2l_content_wwl) - Parei em [Consultar dados relacionais no Azure](https://docs.microsoft.com/pt-br/learn/modules/query-relational-data/?wt.mc_id=esi_m2l_content_wwl) // Introdução - ... <br>
+0 - [Course DP-900T00: Microsoft Azure Data Fundamental](https://docs.microsoft.com/pt-br/users/msftofficialcurriculum-4292/collections/neqjf74rqyw86j?wt.mc_id=esi_m2l_content_wwl) - Parei em [Explorar ofertas de dados não relacionais no Azure](https://docs.microsoft.com/pt-br/learn/modules/explore-non-relational-data-offerings-azure/?wt.mc_id=esi_m2l_content_wwl) // Introdução - ... <br>
 1 - [Live DP-900](https://www.youtube.com/watch?v=vdovHsyvnfA) <br>
 1 - [DP-900 Microsoft Azure Virtual Training Day: Data Fundamentals Part 1](https://www.youtube.com/watch?v=xMPeXsze9kM) <br>
 2 - [DP-900 Microsoft Azure Virtual Training Day: Data Fundamentals Part 2](https://www.youtube.com/watch?v=clA55ut3n6w) <br>
