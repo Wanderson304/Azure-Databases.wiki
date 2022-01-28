@@ -49,8 +49,14 @@ Realizar a prova de Azure Database Fundamentos
 
 [Exame DP-300: Administering Relational Databases on Microsoft Azure](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-300) <br>
 
-?????
+[Azure SQL Database Tutorial | Azure SQL Overview | Microsoft Azure Training | DP-300 | JOYATRES |](https://www.youtube.com/watch?v=CPwTCpC39GE) <br>
+[DP-300 Microsoft Azure Certifications Exam](https://www.youtube.com/watch?v=jnn18jHSWtw&list=PLQ2ktTy9rkljDkN0XtfuzT6xfVqHfJGHt) <br>
 
+[DP-300: Administering Relational Databases on](https://www.youtube.com/watch?v=sNpKvxBYCSY&list=PL0tdq6BH7heAmLzvpSyL5MMjljs6E4lB4) <br>
+[DP-300: Administering Relational Databases - Azure DBA](https://www.udemy.com/course/dp-300-administering-relational-databases-azure-dba/) <br>
+
+[Azure DP 300 Part 1 Real Exam Questions](https://www.youtube.com/watch?v=Jnh6le-7_IY&list=PL_0RK_1F4sTBPliE7JSKOGWs1rRMFCd7D) <br>
+[DP-300 Administering Relational Databases on Microsoft Azure Exam 2022 | LATEST QUESTIONS - ANSWERS](https://www.youtube.com/watch?v=OLiaMlR4M34) <br>
 
 **Comandos**
 
