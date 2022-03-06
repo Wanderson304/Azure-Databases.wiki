@@ -8,6 +8,8 @@ https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdm
 2 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) <br>
 3 - [Azure SQL Database | DBA Pleno Azure MySQL MariaDB PostgreSQL SQL Server + T-SQL](https://www.udemy.com/course/dba-no-azure-mysql-mariadb-postgresql-sql-server/) <br>
 
+_**Seguir para o preparatório para certificação abaixo:**_
+
 [Retorna a Formação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 
 **Outros**
