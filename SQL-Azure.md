@@ -5,7 +5,7 @@
 
 1.0 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) - OK <br>
 1.1 - [Azure Database Admin Challenge](
-https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdmxdex?WT.mc_id=cloudskillschallenge_9909bf69-bb07-4444-8108-67bd3290ed26)  - [Parei aqui](https://docs.microsoft.com/pt-br/learn/modules/deploy-sql-server-virtual-machine/6-provision-azure-virtual-machines)<br>
+https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdmxdex?WT.mc_id=cloudskillschallenge_9909bf69-bb07-4444-8108-67bd3290ed26)  - [Parei aqui](https://docs.microsoft.com/pt-br/learn/modules/deploy-sql-server-virtual-machine/6a-exercise-provision-sql-server-azure-virtual-machine)<br>
 2 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) <br>
 3 - [Azure SQL Database | DBA Pleno Azure MySQL MariaDB PostgreSQL SQL Server + T-SQL](https://www.udemy.com/course/dba-no-azure-mysql-mariadb-postgresql-sql-server/) <br>
 
