@@ -2,6 +2,7 @@
 
 [Documentação do SQL Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/) <br>
 [Guia estratégico para tratar dos requisitos de segurança comuns no Banco de Dados SQL do Azure e na Instância Gerenciada de SQL do Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/database/security-best-practice) <br>
+[Laboratório SQL Server em uma VM](https://docs.microsoft.com/pt-br/learn/modules/deploy-sql-server-virtual-machine/6a-exercise-provision-sql-server-azure-virtual-machine) <br>
 
 1.0 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) - OK <br>
 1.1 - [Azure Database Admin Challenge](
