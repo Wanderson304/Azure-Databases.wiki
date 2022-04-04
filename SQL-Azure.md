@@ -21,6 +21,7 @@ _**Seguir para o preparatório para certificação abaixo:**_
 [Azure na Prática Gratuito #7 - Administrando Bancos de Dados no Azure](https://www.youtube.com/watch?v=0GlihqlIzzY) - OK<br>
 [Automatizando a criação de bancos de dados no Azure](https://www.youtube.com/watch?v=zK6PoMX2tLM) - OK <br>
 [Azure SQL para iniciantes - Oficial Microsoft](https://www.youtube.com/watch?v=JpMjJzJaLAg&list=PLlrxD0HtieHi5c9-i_Dnxw9vxBY-TqaeN&index=2) - ...<br>
+[Script de Criação de banco de Dados](https://docs.microsoft.com/pt-br/learn/modules/deploy-azure-sql-database/3-deploy-single) <br>
 
 **Backup**
 
