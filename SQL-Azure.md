@@ -69,3 +69,4 @@ _**Seguir para o preparatório para certificação abaixo:**_
 **Segurança**
 
 [Segurança de rede e Identidade do SQL Azure](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/10-summary) <br>
+[Criar regra de Firewall via T-SQL](https://docs.microsoft.com/pt-br/learn/modules/protect-data-transit-rest/6a-exercise-configure-azure-sql-database-firewall) <br>
