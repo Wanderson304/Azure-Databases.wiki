@@ -4,6 +4,11 @@
 [Guia estratégico para tratar dos requisitos de segurança comuns no Banco de Dados SQL do Azure e na Instância Gerenciada de SQL do Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/database/security-best-practice) <br>
 [Laboratório SQL Server em uma VM](https://docs.microsoft.com/pt-br/learn/modules/deploy-sql-server-virtual-machine/6a-exercise-provision-sql-server-azure-virtual-machine) <br>
 
+_Azure SQL Database emulator_
+
+[**local development experience for Azure SQL**](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-overview?view=azuresql) <br>
+[**Introducing the Azure SQL Database emulator (preview)](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-sql-database-emulator?view=azuresql**) <br>
+
 1.0 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) - OK <br>
 1.1 - [Azure Database Admin Challenge](
 https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdmxdex?WT.mc_id=cloudskillschallenge_9909bf69-bb07-4444-8108-67bd3290ed26) - [Parei aqui](https://docs.microsoft.com/pt-br/learn/modules/configure-automatic-deployment-azure-sql-database/?WT.mc_id=cloudskillschallenge_9909bf69-bb07-4444-8108-67bd3290ed26&source=docs) <br>
