@@ -7,11 +7,13 @@
 _Azure SQL Database emulator_
 
 [**local development experience for Azure SQL**](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-overview?view=azuresql) <br>
+
 [**Introducing the Azure SQL Database emulator (preview)](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-sql-database-emulator?view=azuresql**) <br>
 
 1.0 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) - OK <br>
 1.1 - [Azure Database Admin Challenge](
 https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdmxdex?WT.mc_id=cloudskillschallenge_9909bf69-bb07-4444-8108-67bd3290ed26) - [Parei aqui](https://docs.microsoft.com/pt-br/learn/modules/configure-automatic-deployment-azure-sql-database/5-exercise-deploy-azure-database-using-template) <br>
+1.2 [PostgreSQL, MySQL, Cosmos DB...: indo além do Azure SQL na nuvem!](https://www.youtube.com/watch?v=Uhkd5n908r0) <br>
 2 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) - _Login con Linkedin_ <br>
 3 - [DBA Sênior no Azure - MySQL - MariaDB - PostgreSQL - SQL Server](https://hotmart.com/product/dba-senior-no-azure-mysql-mariadb-postgresql-sql-server/F55456272O) <br>
 
