@@ -2,7 +2,7 @@
 
 [Documentação do SQL Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/) <br>
 [Guia estratégico para tratar dos requisitos de segurança comuns no Banco de Dados SQL do Azure e na Instância Gerenciada de SQL do Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/database/security-best-practice) <br>
-[Laboratório SQL Server em uma VM](https://docs.microsoft.com/pt-br/learn/modules/deploy-sql-server-virtual-machine/6a-exercise-provision-sql-server-azure-virtual-machine) <br>
+[Laboratório SQL Server em uma VM](https://cursos.powertuning.com.br/path-player?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento&unit=5f116447e32fc327b23d6313Unit) <br>
 
 _Azure SQL Database emulator_
 
