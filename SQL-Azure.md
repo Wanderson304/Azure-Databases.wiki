@@ -65,9 +65,9 @@ _**Seguir para o preparatório para certificação abaixo:**_
 
 [DP-300: Administering Relational Databases on](https://www.youtube.com/watch?v=sNpKvxBYCSY&list=PL0tdq6BH7heAmLzvpSyL5MMjljs6E4lB4) <br>
 [DP-300: Administering Relational Databases - Azure DBA](https://www.udemy.com/course/dp-300-administering-relational-databases-azure-dba/) <br>
-
-[Azure DP 300 Part 1 Real Exam Questions](https://www.youtube.com/watch?v=Jnh6le-7_IY&list=PL_0RK_1F4sTBPliE7JSKOGWs1rRMFCd7D) <br>
 [DP-300 Administering Relational Databases on Microsoft Azure Exam 2022 | LATEST QUESTIONS - ANSWERS](https://www.youtube.com/watch?v=OLiaMlR4M34) <br>
+
+Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es/_edit) <br>
 
 **Comandos**
 
