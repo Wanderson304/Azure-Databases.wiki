@@ -69,6 +69,10 @@ _**Seguir para o preparatório para certificação abaixo:**_
 
 Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es/_edit) <br>
 
+[Microsoft Azure Data Engineering](https://www.youtube.com/watch?v=XidoIFSXPa8&list=PLhLKc18P9YOAEO9F15YFe7WCIrW1VzJjD) <br>
+[]() <br>
+[]() <br>
+
 **Comandos**
 
 [Criar usuário e conceder permissão](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/5-exercise-configure-authentication) <br>
