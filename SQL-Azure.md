@@ -31,6 +31,16 @@ _**Seguir para o preparatório para certificação abaixo:**_
 [Script de Criação de banco de Dados](https://docs.microsoft.com/pt-br/learn/modules/deploy-azure-sql-database/3-deploy-single) <br>
 [ Boas Práticas na Administração de Bancos de Dados no Azure](https://www.youtube.com/watch?v=rXxgCBNxZJ4) <br>
 
+**Comandos**
+
+[Criar usuário e conceder permissão](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/5-exercise-configure-authentication) <br>
+[Permitir que usuários vejam dados mascarados](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/9-exercise-data-classification-masking-audit) <br>
+
+**Segurança**
+
+[Segurança de rede e Identidade do SQL Azure](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/10-summary) <br>
+[Criar regra de Firewall via T-SQL](https://docs.microsoft.com/pt-br/learn/modules/protect-data-transit-rest/6a-exercise-configure-azure-sql-database-firewall) <br>
+
 **Backup**
 
 [Backups automatizados – banco de dados SQL do Azure & SQL Instância Gerenciada](https://docs.microsoft.com/pt-br/azure/azure-sql/database/automated-backups-overview?tabs=single-database) <br>
@@ -67,18 +77,34 @@ _**Seguir para o preparatório para certificação abaixo:**_
 [DP-300: Administering Relational Databases - Azure DBA](https://www.udemy.com/course/dp-300-administering-relational-databases-azure-dba/) <br>
 [DP-300 Administering Relational Databases on Microsoft Azure Exam 2022 | LATEST QUESTIONS - ANSWERS](https://www.youtube.com/watch?v=OLiaMlR4M34) <br>
 
+[Leitura oficial](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-300) <br>
+
 Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es/_edit) <br>
 
-[Microsoft Azure Data Engineering](https://www.youtube.com/watch?v=XidoIFSXPa8&list=PLhLKc18P9YOAEO9F15YFe7WCIrW1VzJjD) <br>
-[]() <br>
-[]() <br>
+**Microsoft Azure Data Engineering**
 
-**Comandos**
+[Exame DP-203: Engenharia de dados no Microsoft Azure](https://learn.microsoft.com/pt-br/certifications/exams/dp-203) <br>
 
-[Criar usuário e conceder permissão](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/5-exercise-configure-authentication) <br>
-[Permitir que usuários vejam dados mascarados](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/9-exercise-data-classification-masking-audit) <br>
+**Cursos**
 
-**Segurança**
+[DP203 Microsoft Azure Data Engineer Associate Certification Training](https://www.youtube.com/watch?v=JBY9nAbuskI&list=PL7ZG6NdDdT8NRHDU5shVgGjlua297bm-H) <br>
+[How to Pass Exam DP-203 Azure Data Engineer Associate in 18 hours](https://www.youtube.com/watch?v=a5jnOYr6JD4&list=PLWsnB2XBNJzKT5llBsX9qGvGPLFCo8V8m&index=17) <br>
+[Recursos do Azure para Engenharia de Dados](https://www.youtube.com/watch?v=1z7SBv_o9B8&t=1s) <br>
+[Azure Week Ed.3 E3 - Engenharia de Dados](https://www.youtube.com/watch?v=0lOmYywIIsQ) <br>
+[Azure DP-203 Data Engineering | DP-203 Certification | DP203 | Azure DP203 | DP 203 | Azure Data](https://www.youtube.com/watch?v=pKXVt1NS52M) <br>
 
-[Segurança de rede e Identidade do SQL Azure](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/10-summary) <br>
-[Criar regra de Firewall via T-SQL](https://docs.microsoft.com/pt-br/learn/modules/protect-data-transit-rest/6a-exercise-configure-azure-sql-database-firewall) <br>
+**Testes**
+
+[DP-203 Exam Prep | Azure Data Engineering | Design and implement data storage| Part - 1](https://www.youtube.com/watch?v=zdM2np3V5CU) <br>
+[Exam Prep Session - Data Engineering on Microsoft Azure |Design and Design Data Processing |Part - 2](https://www.youtube.com/watch?v=C9HK3Sd5FQw) <br>
+[Exam Prep Session - Data Engineering on Microsoft Azure | Design & Implement Data Security| Part - 3](https://www.youtube.com/watch?v=Vh-dOK_74Yk) <br>
+[DP203 Exam Preparation | Monitoring & Optimizing Data Storage & Data Processing | Part - 4](https://www.youtube.com/watch?v=kdAxxfwPuAE) <br>
+[DP 203 Dumps | DP 203 Real Exam Questions ](https://www.youtube.com/watch?v=mbo43UgIkYc&list=PL0AYtrUw-NRQu89sbJNXPEo0dkBVTujY5) <br>
+[DP-203 Dumps Data Engineering on Microsoft Azure Dumps April 2022 NOTE: Passing score: 800 to 850](https://www.youtube.com/watch?v=Ij3A1pt0cMI) <br>
+[Data Engineering DP-203 Exam Prep by Armando Lacerda](https://www.youtube.com/watch?v=x7dZA8jQeac) <br>
+[DP- 203 Exam Experience & overview , September 2021](https://www.youtube.com/watch?v=-FUMomndiLo) <br>
+[?????]() <br>
+
+[Leitura oficial](https://learn.microsoft.com/pt-br/certifications/exams/dp-203) <br>
+
+Seguir para certificação [Exame oficial]() <br>
