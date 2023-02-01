@@ -86,6 +86,7 @@ _**Seguir para o preparatório para certificação abaixo:**_
 [DP-300 Administering Relational Databases on Microsoft Azure](https://www.udemy.com/course/dp-300-administering-relational-databases-on-microsoft-azure-h/) <br>
 
 [Leitura oficial](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-300) <br>
+[Leitura oficial II](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/1o3xt7wwr731?WT.mc_id=cloudskillschallenge_4aeb220c-34c3-4701-964a-e6858dbd3f02) <br>
 
 Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/wiki/3.0-Certifica%C3%A7%C3%B5es/_edit) <br>
 
