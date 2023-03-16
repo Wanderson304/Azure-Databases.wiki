@@ -31,6 +31,9 @@ _**Seguir para o preparatório para certificação abaixo:**_
 [Script de Criação de banco de Dados](https://docs.microsoft.com/pt-br/learn/modules/deploy-azure-sql-database/3-deploy-single) <br>
 [ Boas Práticas na Administração de Bancos de Dados no Azure](https://www.youtube.com/watch?v=rXxgCBNxZJ4) <br>
 
+[Azure SQL Database além do básico | 2a edição](https://www.youtube.com/watch?v=CIjrJDMOrgA) <br>
+[Azure SQL Database além do básico | 2a edição](https://www.youtube.com/watch?v=O0ErfpDv3zM) <br>
+
 **Comandos**
 
 [Criar usuário e conceder permissão](https://docs.microsoft.com/pt-br/learn/modules/azure-sql-secure-data/5-exercise-configure-authentication) <br>
