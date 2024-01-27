@@ -1,6 +1,6 @@
 **Microsoft Fabric**
 
-[Doc Fabric](https://docs.microsoft.com/pt-br/power-bi/admin/) <br>
+[Microsoft Fabric para administradores](https://docs.microsoft.com/pt-br/power-bi/admin/) <br>
 
 [Microsoft Fabric: Essa NOVIDADE vai REVOLUCIONAR o Power BI](https://www.youtube.com/watch?v=qda25otGwD0) <br>
 [Introdução ao Microsoft Fabric: Uma Plataforma Completa de Análise de Dados ](https://www.youtube.com/watch?v=f69ZDw0A5Sk) <br>
