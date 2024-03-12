@@ -89,6 +89,7 @@ _**Seguir para o preparatório para certificação abaixo:**_
 [DP-300 Administering Relational Databases on Microsoft Azure Exam 2022 | LATEST QUESTIONS - ANSWERS](https://www.youtube.com/watch?v=OLiaMlR4M34) <br>
 [DP-300 Administering Relational Databases on Microsoft Azure](https://www.udemy.com/course/dp-300administering-relational-databases-on-microsoft-azure/) <br>
 [DP-300 Administering Relational Databases on Microsoft Azure](https://www.udemy.com/course/dp-300-administering-relational-databases-on-microsoft-azure-h/) <br>
+[Passe na DP-300 Azure Database Administrator Associate DP300](https://www.udemy.com/course/passe-na-dp-300-azure-database-administrator-associate-dp300/?couponCode=ST15MT31224) - [[2023]]<br>
 
 [Leitura oficial](https://docs.microsoft.com/pt-br/learn/certifications/exams/dp-300) <br>
 [Leitura oficial II](https://learn.microsoft.com/en-us/users/cloudskillschallenge/collections/1o3xt7wwr731?WT.mc_id=cloudskillschallenge_4aeb220c-34c3-4701-964a-e6858dbd3f02) <br>
