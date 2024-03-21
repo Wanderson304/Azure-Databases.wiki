@@ -6,5 +6,6 @@
 **Outros**
 
 [sqlworkshops-azuresqllabs](https://github.com/microsoft/sqlworkshops-azuresqllabs) - [[LABS]] <br>
+[sqlworkshops](https://github.com/microsoft/sqlworkshops) - [[Vários LABS]] <br>
 [Azure Database Migration Guides](https://learn.microsoft.com/en-us/data-migration/?step=1) <br>
 
