@@ -15,6 +15,9 @@
 [Migração de banco de dados com Azure Database Migration Service (DMS)](https://www.youtube.com/watch?v=lzdK8B0PXZI&t=3s) <br>
 [COMO MIGRAR UM BANCO SQL SERVER LOCAL PARA O AZURE | DBA ON BOARDING](https://www.youtube.com/watch?v=aROfkBg466k) <br>
 
+[DIA A DIA DE UM DBA | Migrando instância gerenciada para o Azure SQL Database](https://www.youtube.com/watch?v=1FRnQcBb0Pk&t=34s) <br>
+[Migrando instância gerenciada para o Azure SQL database](https://www.youtube.com/watch?v=ofeOeu78Xlo) <br>
+
 **Outros**
 
 [????]() <br>
