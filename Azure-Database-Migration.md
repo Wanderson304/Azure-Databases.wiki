@@ -10,6 +10,11 @@
 [Azure Migrate Hands-on lab](https://www.youtube.com/watch?v=hiIWd3upOEE) <br>
 [Migrating SQL Database On-Premise to Azure SQL Database using Data Migration Assistant (DMA)](https://www.youtube.com/watch?v=uneV5TORArE) <br>
 
+[Migrar dados do SQL Server para Azure Sql Dabatase](https://www.youtube.com/watch?v=-VBk_bu9JnM) <br>
+[Migrar Estrutura e Dados no SQL Azure](https://www.youtube.com/watch?v=TEiATwLhF8A&list=PL3CylihEP9US6F7pnMIB0ICHv1uUv5Dnc) <br>
+[Migração de banco de dados com Azure Database Migration Service (DMS)](https://www.youtube.com/watch?v=lzdK8B0PXZI&t=3s) <br>
+[COMO MIGRAR UM BANCO SQL SERVER LOCAL PARA O AZURE | DBA ON BOARDING](https://www.youtube.com/watch?v=aROfkBg466k) <br>
+
 **Outros**
 
 [????]() <br>
