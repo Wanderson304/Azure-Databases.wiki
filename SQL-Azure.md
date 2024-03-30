@@ -20,6 +20,10 @@ https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdm
 3.2 - [Azure Database Administrator](https://learn.microsoft.com/pt-br/collections/1o3xt7wwr731?WT.mc_id=cloudskillschallenge_4aeb220c-34c3-4701-964a-e6858dbd3f02) <br>
 3.3 - [DP-300: Administering Microsoft Azure SQL Solutions (DBA)](https://www.udemy.com/course/dp-300-administering-relational-databases-azure-dba/?couponCode=ST15MT31224) <br>
 
+[Replicação e Alta Disponibilidade no SQL Database do Azure - Disaster Recovery](https://www.youtube.com/watch?v=AqwyjN1RYfU) <br>
+[O QUE É DISASTER RECOVERY NO SQL SERVER ? | DBA ON BOARDING](https://www.youtube.com/watch?v=7L5XRICUkFk) <br>
+[Azure SQL Database - Como replicar os dados entre a nuvem e o banco local (On-premisses)](https://www.youtube.com/watch?v=k1hyQ2TjUPc) <br>
+
 _**Seguir para o preparatório para certificação abaixo:**_
 
 [Retorna a Formação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
