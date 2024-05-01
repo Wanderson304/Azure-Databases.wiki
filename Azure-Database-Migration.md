@@ -21,4 +21,4 @@
 
 **Outros**
 
-[????]() <br>
+[Migrating SQL Database On-Premise to Azure SQL Database through SSMS](https://www.youtube.com/watch?v=8vjWLaAOgqE) <br>
