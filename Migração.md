@@ -24,3 +24,4 @@
 [Migrating SQL Database On-Premise to Azure SQL Database through SSMS](https://www.youtube.com/watch?v=8vjWLaAOgqE) <br>
 [Migrating SQL Database On-Premise to Azure SQL Database using Data Migration Assistant (DMA)](https://www.youtube.com/watch?v=uneV5TORArE&t=2s) <br>
 [Migrating SQL Database On-Premise to Azure SQL Database using Azure Database Migration Service (DMS)](https://www.youtube.com/watch?v=bGky_Xv6Mgc) <br>
+[Migrating SQL Database On-Premise to Azure SQL Database using database replication](https://www.youtube.com/watch?v=Rk04cAqz05w) <br>
