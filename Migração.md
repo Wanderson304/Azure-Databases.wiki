@@ -27,3 +27,4 @@
 [Migrating SQL Database On-Premise to Azure SQL Database using database replication](https://www.youtube.com/watch?v=Rk04cAqz05w) <br>
 [On Premise SQL Server to Azure | Azure DMS Migration | SQL Server Migration to Azure | Azure SQL](https://www.youtube.com/watch?v=Suw6Wan13xM&t=27s) <br>
 [Azure Migrate SQL Server from onpremise to Azure Cloud DEMO Step by step](https://www.youtube.com/watch?v=h-XoPmqJD9E) <br>
+[Migrate SQL Server 2008 or SQL Server 2008 R2 to an Azure SQL Database managed instance](https://www.youtube.com/watch?v=Daa5YDu4wtg) <br>
