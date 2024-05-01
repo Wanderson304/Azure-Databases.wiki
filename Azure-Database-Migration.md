@@ -1,6 +1,7 @@
 **Azure Database Migration**
 
 [Doc Azure Database Migration](https://docs.microsoft.com/en-us/data-migration/) <br>
+[Doc Ferramentas e recursos para apoiar migração](https://learn.microsoft.com/en-us/training/modules/migrate-sql-workloads-azure-virtual-machines/2-migration-strategies-and-options) <br>
 
 [Como Migrar Serviços e Servidores para o Azure começando do Zero](https://www.youtube.com/watch?v=fD51_KaM5XE) <br>
 [How to migrate SQL Server databases to Azure](https://www.youtube.com/watch?v=P_4EaqVR5PI) <br>
