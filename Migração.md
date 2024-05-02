@@ -34,10 +34,10 @@
 [Migration of Databases from On-premises to Azure Managed Instance using Log Replay Service](https://www.youtube.com/watch?v=yKhwna2b7tw) <br>
 [Learn Live: Migrate SQL workloads to Azure Managed Instances | DIS07](https://www.youtube.com/watch?v=TXiv35okOpE) <br>
 
-[Migrate OnPremise SQL to Azure || Part 1 - Introduction || Ms Azure](https://www.youtube.com/watch?v=NRPRz_SO0vE) - [[TOP]] <b4>
-[Migrate OnPremise SQL to Azure || Part 2 - Onpremise to IaaS(Sql server on VM)|| Ms Azure](https://www.youtube.com/watch?v=96QhC4VALv4) - [[TOP]] <b4>
-[Migrate OnPremise SQL to Azure SQL Database (PaaS) || Part 3 || DACPAC & BACPAC](https://www.youtube.com/watch?v=0mIf5pcg3Ko) - [[TOP]] <b4>
-[Data Migration Assistant || Part 4 || Migrate Onpremise SQL to Azure || Ms Azure](https://www.youtube.com/watch?v=PWdwhx3fpKA) - [[TOP]] <b4>
-[Azure Database Migration Service || Part 5 || Migrate Onpremise SQL to Azure || Ms Azure](https://www.youtube.com/watch?v=5EZWaG2oEKc) - [[TOP]] <b4>
-[Orphan Users in Azure SQL DB || Part - 6 || Migrate OnPremise SQL to Azure || Ms Azure](https://www.youtube.com/watch?v=XIfiBDw3bHY) - [[TOP]] <b4>
+[Migrate OnPremise SQL to Azure || Part 1 - Introduction || Ms Azure](https://www.youtube.com/watch?v=NRPRz_SO0vE) - [[TOP]] <br>
+[Migrate OnPremise SQL to Azure || Part 2 - Onpremise to IaaS(Sql server on VM)|| Ms Azure](https://www.youtube.com/watch?v=96QhC4VALv4) - [[TOP]] <br>
+[Migrate OnPremise SQL to Azure SQL Database (PaaS) || Part 3 || DACPAC & BACPAC](https://www.youtube.com/watch?v=0mIf5pcg3Ko) - [[TOP]] <br>
+[Data Migration Assistant || Part 4 || Migrate Onpremise SQL to Azure || Ms Azure](https://www.youtube.com/watch?v=PWdwhx3fpKA) - [[TOP]] <br>
+[Azure Database Migration Service || Part 5 || Migrate Onpremise SQL to Azure || Ms Azure](https://www.youtube.com/watch?v=5EZWaG2oEKc) - [[TOP]] <br>
+[Orphan Users in Azure SQL DB || Part - 6 || Migrate OnPremise SQL to Azure || Ms Azure](https://www.youtube.com/watch?v=XIfiBDw3bHY) - [[TOP]] <br>
 
