@@ -5,6 +5,8 @@
 [Comparação de recursos: Banco de Dados SQL do Azure e Instância Gerenciada de SQL do Azure](https://learn.microsoft.com/en-us/azure/azure-sql/database/features-comparison?view=azuresql) <br>
 [Laboratório SQL Server em uma VM](https://cursos.powertuning.com.br/path-player?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento&unit=5f116447e32fc327b23d6313Unit) <br>
 
+Associado a [Formação/Azure Labs](https://github.com/Wanderson304/Azure-Databases/wiki/0---Forma%C3%A7%C3%A3o) 
+
 _Azure SQL Database emulator_
 
 [**local development experience for Azure SQL**](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-overview?view=azuresql) <br>
