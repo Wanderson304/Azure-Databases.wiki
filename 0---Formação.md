@@ -3,6 +3,8 @@
 [Doc ](https://docs.microsoft.com/pt-br/azure/azure-sql/) <br>
 [Doc  Instância Gerenciada de SQL do Azure](https://docs.microsoft.com/pt-br/azure/azure-sql/database/single-database-create-quickstart?tabs=azure-portal) <br>
 
+[Associado a Azure SQL](https://github.com/Wanderson304/Azure-Databases/wiki/SQL-Azure) <br>
+
 **Outros**
 
 [sqlworkshops-azuresqllabs](https://github.com/microsoft/sqlworkshops-azuresqllabs) - [[LABS]] <br>
