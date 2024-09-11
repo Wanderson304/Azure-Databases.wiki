@@ -11,7 +11,7 @@ _Azure SQL Database emulator_
 
 [**local development experience for Azure SQL**](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-overview?view=azuresql) <br>
 
-[**Introducing the Azure SQL Database emulator (preview)](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-sql-database-emulator?view=azuresql**) <br>
+[ntroducing the Azure SQL Database emulator (preview)](https://docs.microsoft.com/en-us/azure/azure-sql/database/local-dev-experience-sql-database-emulator?view=azuresql**) <br>
 
 1.0 - [Azure Databases para Iniciantes](https://www.udemy.com/course/desvendando-o-azure-sql-database/) - OK <br>
 1.1 - [Azure Database Admin Challenge](
