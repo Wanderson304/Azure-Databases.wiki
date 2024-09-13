@@ -5,6 +5,7 @@
 
 Associado a [Microsoft Fabric](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/Microsoft-Fabric) <br>
 Associado a [Azure SQL](https://github.com/Wanderson304/Azure-Databases/wiki/SQL-Azure) <br>
+Associado a [Databricks](https://github.com/Wanderson304/Data-Engineer/wiki/Databricks) <br>
 
 **Outros**
 
