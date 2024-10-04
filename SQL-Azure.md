@@ -105,7 +105,8 @@ Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/w
 
 **Microsoft Azure Data Engineering**
 
-[Exame DP-203: Engenharia de dados no Microsoft Azure](https://learn.microsoft.com/pt-br/certifications/exams/dp-203) <br>
+[Detalhes do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/azure-data-engineer/?source=recommendations&practice-assessment-type=certification) <br>
+[Guia do Exame](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-203) <br>
 
 **Cursos**
 
@@ -114,6 +115,10 @@ Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/w
 [Recursos do Azure para Engenharia de Dados](https://www.youtube.com/watch?v=1z7SBv_o9B8&t=1s) <br>
 [Azure Week Ed.3 E3 - Engenharia de Dados](https://www.youtube.com/watch?v=0lOmYywIIsQ) <br>
 [Azure DP-203 Data Engineering | DP-203 Certification | DP203 | Azure DP203 | DP 203 | Azure Data](https://www.youtube.com/watch?v=pKXVt1NS52M) <br>
+
+[Curso Engenharia de dados no Microsoft Azure](https://learn.microsoft.com/pt-br/training/modules/microsoft-azure-data-engineering-academic-programs/?source=recommendations) <br>
+[Curso Engenharia de dados no Microsoft Azure ](https://learn.microsoft.com/pt-br/training/courses/dp-203t00) <br>
+[DP-203 - Data Engineering on Microsoft Azure](https://www.udemy.com/course/data-engineering-on-microsoft-azure/?couponCode=2021PM25) <br>
 
 **Testes**
 
