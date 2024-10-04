@@ -135,3 +135,5 @@ Seguir para [Preparatório DP-300](https://github.com/Wanderson304/Azure-Geral/w
 [Leitura oficial](https://learn.microsoft.com/pt-br/certifications/exams/dp-203) <br>
 
 Seguir para certificação [Exame oficial]() <br>
+
+[Continuar formação Aqui](https://github.com/Wanderson304/BI-Plataforma-Microsoft/wiki/01-%E2%80%90-Microsoft-Fabric) <br>
