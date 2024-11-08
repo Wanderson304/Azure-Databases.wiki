@@ -17,7 +17,7 @@ _Azure SQL Database emulator_
 1.1 - [Azure Database Admin Challenge](
 https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdmxdex?WT.mc_id=cloudskillschallenge_9909bf69-bb07-4444-8108-67bd3290ed26) - OK <br>
 2.1 - [Azure SQL Database | Módulo  02: Administrando o Azure SQL Database](https://cursos.powertuning.com.br/course?courseid=mdulo-02-azure-sql-database-performance-e-monitoramento) - [[Login com Linkedin]] - OK  <br>
-2.2 - [PostgreSQL, MySQL, Cosmos DB...: indo além do Azure SQL na nuvem!](https://www.youtube.com/watch?v=Uhkd5n908r0) - 00:20:00 <br>
+2.2 - [PostgreSQL, MySQL, Cosmos DB...: indo além do Azure SQL na nuvem!](https://www.youtube.com/watch?v=Uhkd5n908r0) - 00:40:00 <br>
 2.3 - [Azure SQL Database além do básico](https://www.youtube.com/watch?v=CIjrJDMOrgA&t=10s) <br>
 3.2 - [Azure Database Administrator](https://learn.microsoft.com/pt-br/collections/1o3xt7wwr731?WT.mc_id=cloudskillschallenge_4aeb220c-34c3-4701-964a-e6858dbd3f02) <br>
 3.3 - [DP-300: Administering Microsoft Azure SQL Solutions (DBA)](https://www.udemy.com/course/dp-300-administering-relational-databases-azure-dba/?couponCode=ST15MT31224) <br>
