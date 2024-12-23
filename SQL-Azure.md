@@ -29,7 +29,7 @@ https://docs.microsoft.com/pt-br/users/cloudskillschallenge/collections/5d3khwdm
 
 _**Seguir para o preparatório para certificação abaixo:**_
 
-[Retorna a Formação Azure](https://github.com/Wanderson304/Azure-Geral/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
+Siga para formação de [Windows Server Hybrid ](https://github.com/Wanderson304/Azure-Geral/wiki/Windows-Server-Hybrid) <br>
 
 **Outros**
 
