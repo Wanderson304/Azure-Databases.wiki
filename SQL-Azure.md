@@ -62,6 +62,7 @@ Siga para formação de [Windows Server Hybrid ](https://github.com/Wanderson304
 [Início Rápido: Backup e restauração do SQL no serviço de armazenamento de Blob do Azure](https://docs.microsoft.com/pt-br/sql/relational-databases/tutorial-sql-server-backup-and-restore-to-azure-blob-storage-service?view=sql-server-ver15&tabs=SSMS) <br>
 [How to use Azure Blog Storage for SQL Server Backup and Restore](https://www.mssqltips.com/sqlservertip/5941/how-to-use-azure-blog-storage-for-sql-server-backup-and-restore/) <br>
 [Azure Backup: SQL Databases and How To Back Them Up](https://cloud.netapp.com/blog/hosted-database-backup-azure) <br>
+[Backup e Restore no Azure SQL Database: O Guia Completo para DBAs](https://www.youtube.com/watch?v=WNOL3JtVpfg) <br>
 
 **Certificação**
 
